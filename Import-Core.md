@@ -19,8 +19,6 @@ Now edit your info file with any text editor, note it should be `JSON` structure
 }
 ```
 
-be sure to save the file with `ASCII` encoding
-
 Now Create folder named `AnyCore`, then move your files into this folder:
 - nes_libretro.dll
 - nes_libretro.png
