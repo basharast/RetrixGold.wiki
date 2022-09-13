@@ -28,9 +28,19 @@ RetriXGold will try to match your folders names with the consoles
 
 You can always select specific games folder for the selected console from "Main->Management"
 
-![CoreManagement](https://user-images.githubusercontent.com/3244951/186880563-03863cbf-3db0-45c5-82a9-0081305c0885.png)
+![Management](https://user-images.githubusercontent.com/3244951/189989455-20a0db46-da6d-4260-87ad-ae9f786a28f2.png)
+
 
 This folder will override any folder selected from the root (if any)
+
+
+## Core Tools
+
+You can perform many actions with the selected system (backup, restore..etc)
+
+![Tools](https://user-images.githubusercontent.com/3244951/189989615-10c11823-699d-4d05-9ea5-236a8d799282.png)
+
+
 
 # Screen Scale
 
@@ -40,7 +50,8 @@ there is already built-in 'Auto Fit' function to keep the output scaled
 
 but you can change these settings in-game from 'Custom Scale' dialog
 
-![CustomScale](https://user-images.githubusercontent.com/3244951/186881058-72c8b08c-92cf-4894-9a46-80f12fcfe762.png)
+![Scale](https://user-images.githubusercontent.com/3244951/189989769-1f7aaf95-f3b6-4bc9-9bf1-25fa97d7392e.png)
+
 
 The dialog will contain scale, offset, and aspect ratio settings
 
@@ -49,18 +60,25 @@ The dialog will contain scale, offset, and aspect ratio settings
 These settings will be saved for the current console except if you choose to save it for the current game only.
 
 
-# Other Settings
+# In-Game Menu
 
-You can customize the following:
+The default shortcut for In-Game menu is:
+
+- XBox `Left Thumbstick`
+- PC `Number 6`
+- Touch `Gear Icon at the bottom`
+
+You can customize the a lot of things:
 - GamePad controls
 - GamePads ports mapping
 - Keyboard controls
 - Core options
+- Debug Tool
 - and more
 
-![In-GameSettings](https://user-images.githubusercontent.com/3244951/186881635-c8a41b4f-16d7-4c68-af00-d67083899c40.png)
+![In-Game](https://user-images.githubusercontent.com/3244951/189989873-32b4e377-cd91-4a1d-a9a3-17d18e70cb64.png)
 
-These settings available from the menu as in the picture above, and in In-Game menu aka 'XBOX menu'
+
 
 
 
