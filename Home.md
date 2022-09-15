@@ -2,15 +2,16 @@ Welcome to the RetrixGold wiki!
 
 # How to start?
 
-## Store
-
-Store release will come without cores, you have to do extra step to install them
-
-Visit <a href="https://retrix.astifan.online/cores.html">for installation process</a>
-
 ## Sideload
 
-If you installed RetriXGold by your self, you can skip the installation step
+You need to install the following before installing RetriXGold:
+
+- Certificate `RetriX.UWP_3.0.0.0_[x64 / x86 / ARM].crt`
+- Then install all packages in `Dependencies` folder
+- Now you can install `RetriX.UWP_3.0.0.0_[x64 / x86 / ARM].appx`
+
+for more extra details <a href="https://retrix.astifan.online/installation.html">click here</a>
+
 
 
 # Setup games folder
