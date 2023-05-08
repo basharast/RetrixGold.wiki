@@ -6,7 +6,10 @@ Welcome to the RetrixGold wiki!
 
 You need to install the following before installing RetriXGold:
 
-- Certificate `RetriX.UWP_3.0.0.0_[x64 / x86 / ARM].crt`
+- Certificate `RetriX.UWP_3.0.0.0_[x64 / x86 / ARM].crt` as `Local Machine`->`Trusted People`
+
+![Certificate](https://user-images.githubusercontent.com/3244951/236830326-98815744-d622-4c7f-a6cf-309492c6f4fe.jpg)
+
 - Then install all packages in `Dependencies` folder
 - Now you can install `RetriX.UWP_3.0.0.0_[x64 / x86 / ARM].appx`
 
